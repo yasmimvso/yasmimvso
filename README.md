@@ -5,7 +5,7 @@
 &nbsp;&nbsp;&nbsp;
 
 <p align="center">
-  Curious about data, automation, and intelligent systems. I'm currently working across data initiatives, AI agents, data engenieering, data driven while continuing to grow as a technologist and problem solver.
+  Curious about data, automation, and intelligent systems. I'm currently working across data initiatives, AI agents, data engineering, data driven while continuing to grow as a technologist and problem solver.
 </p>
 
 &nbsp;
